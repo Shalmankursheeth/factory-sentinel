@@ -1,0 +1,353 @@
+{
+  "clean": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "confidence_only": {
+      "coverage": 0.958,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.993,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.986,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "blur sigma 1": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "confidence_only": {
+      "coverage": 0.965,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.979,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.896,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "blur sigma 2": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "confidence_only": {
+      "coverage": 0.889,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 0.993,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.986,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.812,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "blur sigma 3": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "confidence_only": {
+      "coverage": 0.819,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 0.965,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.958,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.625,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "noise sigma 10": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "confidence_only": {
+      "coverage": 0.965,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.993,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.819,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "noise sigma 25": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "confidence_only": {
+      "coverage": 0.924,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 0.993,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.979,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.0,
+      "acc_on_accepted": null,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "noise sigma 50": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 0.972,
+      "wrong_accepted_pct_of_all": 2.8
+    },
+    "confidence_only": {
+      "coverage": 0.646,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 0.889,
+      "acc_on_accepted": 0.992,
+      "wrong_accepted_pct_of_all": 0.7
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.889,
+      "acc_on_accepted": 0.992,
+      "wrong_accepted_pct_of_all": 0.7
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.0,
+      "acc_on_accepted": null,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "brightness x0.4": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "confidence_only": {
+      "coverage": 0.826,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 0.958,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.951,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.771,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "brightness x0.7": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "confidence_only": {
+      "coverage": 0.944,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.993,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.944,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "brightness x1.4": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "confidence_only": {
+      "coverage": 0.931,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 0.986,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.931,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.854,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "brightness x1.8": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 0.972,
+      "wrong_accepted_pct_of_all": 2.8
+    },
+    "confidence_only": {
+      "coverage": 0.819,
+      "acc_on_accepted": 0.992,
+      "wrong_accepted_pct_of_all": 0.7
+    },
+    "conformal": {
+      "coverage": 0.965,
+      "acc_on_accepted": 0.986,
+      "wrong_accepted_pct_of_all": 1.4
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.854,
+      "acc_on_accepted": 0.992,
+      "wrong_accepted_pct_of_all": 0.7
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.819,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "rotate 15 deg": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "confidence_only": {
+      "coverage": 0.965,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 1.0,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.993,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.986,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    }
+  },
+  "rotate 30 deg": {
+    "always_predict": {
+      "coverage": 1.0,
+      "acc_on_accepted": 0.979,
+      "wrong_accepted_pct_of_all": 2.1
+    },
+    "confidence_only": {
+      "coverage": 0.771,
+      "acc_on_accepted": 1.0,
+      "wrong_accepted_pct_of_all": 0.0
+    },
+    "conformal": {
+      "coverage": 0.958,
+      "acc_on_accepted": 0.993,
+      "wrong_accepted_pct_of_all": 0.7
+    },
+    "conformal+shift_gate": {
+      "coverage": 0.958,
+      "acc_on_accepted": 0.993,
+      "wrong_accepted_pct_of_all": 0.7
+    },
+    "conformal+shift+input_gate": {
+      "coverage": 0.958,
+      "acc_on_accepted": 0.993,
+      "wrong_accepted_pct_of_all": 0.7
+    }
+  }
+}

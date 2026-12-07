@@ -1,0 +1,7 @@
+services:
+  station:
+    build: { context: ., dockerfile: station/Dockerfile }
+    ports: ["8000:8000"]
+    volumes: ["station-data:/data"]
+    environment: { MIN_CONFIDENCE: "0.90" }
+volumes: { station-data: {} }

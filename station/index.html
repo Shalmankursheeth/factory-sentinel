@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset=utf-8><title>Inspection Station</title>
+<style>body{font:14px system-ui;margin:0;background:#f4f5f7;color:#1b1f24}main{max-width:1000px;margin:auto;padding:20px}
+.row{display:flex;gap:14px;flex-wrap:wrap}.card{background:#fff;border:1px solid #dde1e6;border-radius:10px;padding:14px;flex:1;min-width:300px}
+h1{margin:0 0 12px}h2{margin:0 0 8px;font-size:15px}label{display:block;margin:6px 0 2px;color:#59636e}input{padding:5px;width:100%;box-sizing:border-box}
+button{margin-top:8px;padding:7px 12px;border-radius:6px;border:1px solid #1a5fb4;background:#1a5fb4;color:#fff;cursor:pointer}button.sm{padding:3px 8px;margin:0 2px;background:#fff;color:#1a5fb4}
+table{width:100%;border-collapse:collapse;background:#fff;margin-top:14px}td,th{padding:6px 8px;border-bottom:1px solid #eceef1;text-align:left;font-size:13px}
+.PASS{color:#157f3b;font-weight:600}.REJECT{color:#c0262d;font-weight:600}.NEEDS_REVIEW{color:#a15c00;font-weight:600}#msg{margin-top:8px;min-height:20px}
+.stats{display:flex;gap:10px;margin-bottom:12px}.stat{background:#fff;border:1px solid #dde1e6;border-radius:8px;padding:8px 14px}</style></head><body><main>
+<h1>Inspection Station</h1><div class=stats id=stats></div>
+<div class=row>
+<div class=card><h2>Defect check (steel surface)</h2><input type=file id=f1 accept="image/*">
+<button onclick=inspect()>Inspect</button><div id=m1 id=msg></div></div>
+<div class=card><h2>Size check (photo with scale chessboard)</h2><input type=file id=f2 accept="image/*">
+<label>Nominal width (mm)</label><input id=nw value=40><label>Nominal length (mm)</label><input id=nl value=70><label>Tolerance &plusmn; (mm)</label><input id=tol value=0.1>
+<button onclick=meas()>Measure</button><div id=m2></div></div></div>
+<table id=t><thead><tr><th>#<th>Time<th>Type<th>File<th>Result<th>Conf<th>Decision<th>Review<th>ms<th></thead><tbody></tbody></table>
+</main><script>
+const $=id=>document.getElementById(id);
+async function post(url,fd){const r=await fetch(url,{method:'POST',body:fd});const j=await r.json();if(!r.ok)throw new Error(j.detail||r.status);return j}
+async function inspect(){const f=$('f1').files[0];if(!f)return;const fd=new FormData();fd.append('file',f);
+ try{const j=await post('/inspect',fd);$('m1').innerHTML=`<b>${j.result}</b> (${(j.confidence*100).toFixed(1)}%) &rarr; <span class=${j.decision}>${j.decision}</span> in ${j.latency_ms} ms`}catch(e){$('m1').textContent='Error: '+e.message}load()}
+async function meas(){const f=$('f2').files[0];if(!f)return;const fd=new FormData();fd.append('file',f);
+ fd.append('nominal_width_mm',$('nw').value);fd.append('nominal_length_mm',$('nl').value);fd.append('tol_mm',$('tol').value);
+ try{const j=await post('/measure',fd);$('m2').innerHTML=`W ${j.width_mm} / L ${j.length_mm} mm (err ${j.dw}, ${j.dl}) &rarr; <span class=${j.decision}>${j.decision}</span> <small>${j.note}</small>`}catch(e){$('m2').textContent='Error: '+e.message}load()}
+async function review(id,a){const fd=new FormData();fd.append('action',a);await post('/records/'+id+'/review',fd);load()}
+async function load(){const [rs,st]=await Promise.all([fetch('/records').then(r=>r.json()),fetch('/stats').then(r=>r.json())]);
+ $('stats').innerHTML=['total','PASS','REJECT','NEEDS_REVIEW'].map(k=>`<div class=stat>${k}<br><b>${st[k]}</b></div>`).join('')+`<div class=stat>median latency<br><b>${st.median_latency_ms??'-'} ms</b></div>`;
+ $('t').tBodies[0].innerHTML=rs.map(r=>`<tr><td>${r.id}<td>${r.at.slice(11)}<td>${r.kind}<td>${r.file||''}<td>${r.result}<td>${r.confidence!=null?(r.confidence*100).toFixed(0)+'%':''}<td class=${r.decision}>${r.decision}<td>${r.review}<td>${r.latency_ms}<td>${r.review=='NONE'?`<button class=sm onclick="review(${r.id},'CONFIRMED')">Confirm</button><button class=sm onclick="review(${r.id},'OVERRIDDEN_PASS')">Pass</button>`:''}`).join('')}
+load();setInterval(load,4000)
+</script></body></html>

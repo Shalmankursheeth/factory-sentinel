@@ -1,0 +1,32 @@
+[
+  {
+    "true_mm": 2,
+    "n_ok": 5,
+    "mean_err_mm": 0.21,
+    "std_mm": 0.0
+  },
+  {
+    "true_mm": 5,
+    "n_ok": 5,
+    "mean_err_mm": -0.47,
+    "std_mm": 0.0
+  },
+  {
+    "true_mm": 10,
+    "n_ok": 5,
+    "mean_err_mm": 0.68,
+    "std_mm": 0.0
+  },
+  {
+    "true_mm": 20,
+    "n_ok": 5,
+    "mean_err_mm": -0.5,
+    "std_mm": 0.06
+  },
+  {
+    "true_mm": 40,
+    "n_ok": 5,
+    "mean_err_mm": 0.0,
+    "std_mm": 0.0
+  }
+]

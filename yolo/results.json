@@ -1,0 +1,70 @@
+{
+  "val_images": 288,
+  "accuracy": 1.0,
+  "classes": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "per_class_recall": {
+    "crazing": 1.0,
+    "inclusion": 1.0,
+    "patches": 1.0,
+    "pitted_surface": 1.0,
+    "rolled-in_scale": 1.0,
+    "scratches": 1.0
+  },
+  "confusion_matrix": [
+    [
+      48,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      48,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      48,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      48,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      48,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      48
+    ]
+  ]
+}

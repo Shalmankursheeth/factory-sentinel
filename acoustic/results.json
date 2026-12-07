@@ -1,0 +1,68 @@
+{
+  "threshold": 0.630148468285366,
+  "healthy": {
+    "97 (0 HP)": {
+      "clips": 11,
+      "false_alarm_rate": 0.182
+    },
+    "98 (1 HP)": {
+      "clips": 23,
+      "false_alarm_rate": 0.0
+    },
+    "100 (3 HP)": {
+      "clips": 23,
+      "false_alarm_rate": 0.043
+    }
+  },
+  "faults": {
+    "inner 0.007": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    },
+    "ball 0.007": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    },
+    "outer 0.007": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    },
+    "inner 0.014": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    },
+    "ball 0.014": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    },
+    "outer 0.014": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    },
+    "inner 0.021": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    },
+    "ball 0.021": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    },
+    "outer 0.021": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    },
+    "inner 0.007 @3HP": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    },
+    "ball 0.007 @3HP": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    },
+    "outer 0.007 @3HP": {
+      "detected_pct": 100.0,
+      "auroc_vs_other_load_healthy": 1.0
+    }
+  },
+  "note": "trained on healthy at 3 loads; faults never seen"
+}

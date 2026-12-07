@@ -1,0 +1,62 @@
+[
+  {
+    "true_w": 100.0,
+    "true_hole": 20.0,
+    "uncalibrated_w_err": 4.722,
+    "w_err": -0.0,
+    "hole_err": 0.0,
+    "truth": "PASS",
+    "measured": "PASS",
+    "agree": true
+  },
+  {
+    "true_w": 100.25,
+    "true_hole": 20.0,
+    "uncalibrated_w_err": 4.753,
+    "w_err": -0.002,
+    "hole_err": -0.001,
+    "truth": "FAIL",
+    "measured": "FAIL",
+    "agree": true
+  },
+  {
+    "true_w": 100.0,
+    "true_hole": 20.25,
+    "uncalibrated_w_err": 4.722,
+    "w_err": -0.0,
+    "hole_err": -0.004,
+    "truth": "FAIL",
+    "measured": "FAIL",
+    "agree": true
+  },
+  {
+    "true_w": 99.875,
+    "true_hole": 19.75,
+    "uncalibrated_w_err": 4.704,
+    "w_err": -0.001,
+    "hole_err": 0.002,
+    "truth": "FAIL",
+    "measured": "FAIL",
+    "agree": true
+  },
+  {
+    "true_w": 100.0,
+    "true_hole": 19.75,
+    "uncalibrated_w_err": 4.72,
+    "w_err": -0.002,
+    "hole_err": 0.001,
+    "truth": "FAIL",
+    "measured": "FAIL",
+    "agree": true
+  },
+  {
+    "true_w": 100.5,
+    "true_hole": 20.5,
+    "uncalibrated_w_err": 4.785,
+    "w_err": -0.001,
+    "hole_err": -0.002,
+    "truth": "FAIL",
+    "measured": "FAIL",
+    "agree": true
+  }
+]

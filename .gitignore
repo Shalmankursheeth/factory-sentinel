@@ -1,0 +1,18 @@
+# datasets (download with DATA.md) and training outputs
+data_cwru/
+yolo/data_neu_raw/
+yolo/neu/
+yolo/neu_aug/
+yolo/runs/
+detect/pcb_raw/
+detect/pcb/
+detect/runs/
+*.pt
+*.db
+__pycache__/
+*.pyc
+out/approval_queue.json
+station/reject_signal.json
+*.log
+RESUME_QbytX.md
+INTERVIEW_QbytX.md

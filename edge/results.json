@@ -1,0 +1,12 @@
+{
+  "val_accuracy": 0.995,
+  "model_max_abs_diff_vs_torch": 1.33514404296875e-05,
+  "model_agree_pct": 1.0,
+  "model_size_kb": 93.8,
+  "model_ms_per_image": 0.333,
+  "model_int8_max_abs_diff_vs_torch": 21.027587890625,
+  "model_int8_agree_pct": 0.984375,
+  "model_int8_size_kb": 31.0,
+  "model_int8_ms_per_image": 0.297,
+  "torch_ms_per_image": 1.885
+}

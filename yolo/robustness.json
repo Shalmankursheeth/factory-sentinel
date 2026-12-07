@@ -1,0 +1,19 @@
+{
+  "clean_val_images": 269,
+  "accuracy": {
+    "clean": 1.0,
+    "blur sigma 1": 0.654,
+    "blur sigma 2": 0.435,
+    "blur sigma 3": 0.454,
+    "noise sigma 10": 0.145,
+    "noise sigma 25": 0.145,
+    "noise sigma 50": 0.145,
+    "brightness x0.4": 0.981,
+    "brightness x0.7": 1.0,
+    "brightness x1.4": 1.0,
+    "brightness x1.8": 0.907,
+    "rotate 5 deg": 1.0,
+    "rotate 15 deg": 1.0,
+    "rotate 30 deg": 1.0
+  }
+}

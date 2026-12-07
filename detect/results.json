@@ -1,0 +1,21 @@
+{
+  "model": "yolov8n, 25 epochs, imgsz 800, final epoch",
+  "mAP50": 0.8896,
+  "mAP50_95": 0.4606,
+  "precision": 0.927,
+  "recall": 0.8319,
+  "per_class_AP50": {
+    "missing_hole": 0.995,
+    "mouse_bite": 0.8302,
+    "open_circuit": 0.8577,
+    "short": 0.9214,
+    "spur": 0.829,
+    "spurious_copper": 0.9043
+  },
+  "speed_ms_per_image": {
+    "preprocess": 1.2,
+    "inference": 142.5,
+    "loss": 0.0,
+    "postprocess": 1.5
+  }
+}
