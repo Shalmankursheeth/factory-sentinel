@@ -1,0 +1,67 @@
+{
+  "DATA": "SIMULATED - replace with plant data in the feasibility study",
+  "qa": {
+    "auroc": 1.0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "by_kind_recall": {
+      "scratch": 1.0,
+      "dent": 1.0,
+      "crack": 1.0
+    },
+    "localisation_hit": 0.993
+  },
+  "failure": {
+    "auroc": 0.999,
+    "precision": 0.917,
+    "recall": 0.962,
+    "failures_total": 20,
+    "failures_missed": 0,
+    "median_warning_hours": 49.0,
+    "false_alarms_per_healthy_machine_week": 0.0
+  },
+  "assumptions": {
+    "cost_per_unplanned_hour_inr": 50000,
+    "hours_lost_per_breakdown": 6,
+    "planned_fix_hours": 1.5
+  },
+  "est_saving_in_test_window_inr": 4500000.0,
+  "tickets": [
+    {
+      "id": "T-0001",
+      "type": "defect",
+      "severity": "HIGH",
+      "subject": "Part #150 anomaly (scratch)",
+      "evidence": "score 0.86 > threshold 0.31",
+      "recommended_action": "Pull the part and inspect station tooling; hold the batch until QA signs off.",
+      "status": "PENDING_HUMAN_APPROVAL"
+    },
+    {
+      "id": "T-0002",
+      "type": "defect",
+      "severity": "HIGH",
+      "subject": "Part #151 anomaly (dent)",
+      "evidence": "score 0.71 > threshold 0.31",
+      "recommended_action": "Pull the part and inspect station tooling; hold the batch until QA signs off.",
+      "status": "PENDING_HUMAN_APPROVAL"
+    },
+    {
+      "id": "T-0003",
+      "type": "failure",
+      "severity": "HIGH",
+      "subject": "Machine 3 at hour 336",
+      "evidence": "failure-in-48h probability 1.00",
+      "recommended_action": "Schedule inspection of bearings/lubrication in the next shift; do not wait for breakdown.",
+      "status": "PENDING_HUMAN_APPROVAL"
+    },
+    {
+      "id": "T-0004",
+      "type": "failure",
+      "severity": "HIGH",
+      "subject": "Machine 3 at hour 330",
+      "evidence": "failure-in-48h probability 1.00",
+      "recommended_action": "Schedule inspection of bearings/lubrication in the next shift; do not wait for breakdown.",
+      "status": "PENDING_HUMAN_APPROVAL"
+    }
+  ]
+}
