@@ -58,7 +58,7 @@ The **inspection station** (`station/`) wires the defect, measurement and review
 - PCB defects were added digitally to real board photos, not captured from production.
 - The steel data has no defect-free class, so a real line needs a "good" class or an anomaly stage.
 - Test sets are small (138–270 images; 57 healthy sound clips).
-- Docker files are written but the image has not been built on my machine yet.
+- Docker: the station image builds (746 MB) and was tested running: health, web UI, defect inspection (4 ms) and measurement all respond. Not deployed to any cloud.
 - No TensorRT or edge-device benchmark; only ONNX on a laptop CPU.
 
 ## Run it
@@ -68,6 +68,9 @@ python station/test_station.py     # inspection station end-to-end test (needs t
 python measure/measure.py          # calibration and measurement
 python vision3d/stereo_height.py   # stereo height
 python edge/train_export.py        # train, export ONNX, benchmark
+
+docker build -f station/Dockerfile -t inspection-station .   # run from the repo root
+docker run -p 8000:8000 inspection-station                   # then open http://localhost:8000
 ```
 
 Datasets are not included. See [DATA.md](DATA.md) for download links and licences.
